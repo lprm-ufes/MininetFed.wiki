@@ -12,12 +12,12 @@ A suas principais funcionalidades incluem:
 
 # Paginas
 
-*[Clientes](Clientes)
-*[Configurações da execução](Configurações-da-execução)
-*[Informações adicionais](Informações-adicionais)
-*[Script de análise](Script-de-análise)
-*[Scripts de apoio](Scripts-de-apoio)
-*[Server](Server)
+* [Clientes](Clientes)
+* [Configurações da execução](Configurações-da-execução)
+* [Informações adicionais](Informações-adicionais)
+* [Script de análise](Script-de-análise)
+* [Scripts de apoio](Scripts-de-apoio)
+* [Server](Server)
 
 # Primeiros passos com o MiniNetFED
 
