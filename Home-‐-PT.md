@@ -12,6 +12,7 @@ A suas principais funcionalidades incluem:
 
 # Paginas
 
+* [Primeiros Passos](Primeiros-Passos-PT)
 * [Clientes](Clientes)
 * [Configurações da execução](Configurações-da-execução)
 * [Informações adicionais](Informações-adicionais)
