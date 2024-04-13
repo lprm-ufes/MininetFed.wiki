@@ -10,6 +10,10 @@ A suas principais funcionalidades incluem:
 * Facilitar a implementação de novas funções de agregação e de seleção de clientes
 * Permitir a implementação de novos treinadores (modelo + dataset + manipulações)
 
+# Paginas
+
+*[Link Text](WikiPage)
+
 # Primeiros passos com o MiniNetFED
 
 ## Clonando o repositório do MiniNetFED
