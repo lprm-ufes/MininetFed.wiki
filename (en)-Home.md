@@ -13,7 +13,7 @@ Its main features include:
 # Pages
 
 * [First Steps](First-Steps)
-* [Clients](Clients)
+* [(en)-Clients](Clients)
 * [Run Settings](Run-Settings)
 * [Additional information](Additional-information)
 * [Analysis script](Analysis-script)
