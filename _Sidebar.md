@@ -1,7 +1,7 @@
 ## Português
 <ul>
    <li><a href="/lprm-ufes/MininetFed/wiki/">Home</a></li> 
-   <li><a href="/lprm-ufes/MininetFed/wiki/">Primeiros-Passos-PT</a></li> 
+   <li><a href="/lprm-ufes/MininetFed/wiki/Primeiros-Passos-PT">Primeiros Passos</a></li> 
    <li><a href="/lprm-ufes/MininetFed/wiki/Clientes">Clientes</a></li> 
    <li><a href="/lprm-ufes/MininetFed/wiki/Configurações-da-execução">Configurações da execução</a></li>
    <li><a href="/lprm-ufes/MininetFed/wiki/Informações-adicionais">Informações adicionais</a></li>
