@@ -15,7 +15,8 @@
 
 ## English
 <ul>
-    <li><a href="/lprm-ufes/MininetFed/wiki/(en)-Home">Home</a></li> 
+    <li><a href="/lprm-ufes/MininetFed/wiki/(en)-Home">Home</a></li>
+    <li><a href="/lprm-ufes/MininetFed/wiki/First-Steps">First Steps</a></li>  
     <li><a href="/lprm-ufes/MininetFed/wiki/(en)-Additional-scripts">Additional scripts</a></li>
     <li><a href="/lprm-ufes/MininetFed/wiki/(en)-Analysis-Script">Analysis Script</a></li>
     <li><a href="/lprm-ufes/MininetFed/wiki/(en)-Clients">Clients</a></li>
