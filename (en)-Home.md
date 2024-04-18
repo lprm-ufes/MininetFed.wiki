@@ -16,6 +16,6 @@ Its main features include:
 * [Analysis script]((en)-Analysis-script)
 * [Additional Scripts]((en)-Additional-Scripts)
 * [Clients]((en)-Clients)
-* [Further Information]((en)-Further-Information)
+* [Further Informations]((en)-Further-Informations)
 * [Server]((en)-Server)
 * [Settings]((en)-Settings)
