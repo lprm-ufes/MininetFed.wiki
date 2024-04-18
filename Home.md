@@ -18,7 +18,7 @@ A suas principais funcionalidades incluem:
 * [Informações adicionais](Informações-adicionais)
 * [Script de análise](Script-de-análise)
 * [Scripts de apoio](Scripts-de-apoio)
-* [Server](Server)
+* [Servidor](Servidor)
 
 
 
