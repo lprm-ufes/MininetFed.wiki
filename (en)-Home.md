@@ -13,9 +13,10 @@ Its main features include:
 # Pages
 
 * [First Steps](First-Steps)
-* [Clients]((en)-Clients)
 * [Run Settings](Run-Settings)
-* [Additional information](Additional-information)
 * [Analysis script](Analysis-script)
-* [Supporting scripts](Supporting-scripts)
+* [Additional Scripts](Additional-Scripts)
+* [Clients]((en)-Clients)
+* [Further Information](Further-Information)
 * [Server](Server)
+* [Settings](Settings)
