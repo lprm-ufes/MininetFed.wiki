@@ -12,8 +12,8 @@ Its main features include:
 
 # Pages
 
-* [First Steps](First-Steps-EN)
-* [Customers](Customers)
+* [First Steps](First-Steps)
+* [Clients](Clients)
 * [Run Settings](Run-Settings)
 * [Additional information](Additional-information)
 * [Analysis script](Analysis-script)
